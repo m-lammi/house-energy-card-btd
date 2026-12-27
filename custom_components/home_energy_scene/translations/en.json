@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Home Energy Scene",
+        "description": "Adds the Home Energy Scene Lovelace card. Configure entities on the card itself after adding it to a dashboard."
+      }
+    },
+    "abort": { "single_instance_allowed": "Only a single instance is allowed." }
+  }
+}
